@@ -1,0 +1,179 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f4f6fb;
+    color: #252b3b;
+    min-height: 100vh;
+    padding: 35px 16px;
+}
+
+.container {
+    max-width: 750px;
+    margin: auto;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.logo {
+    font-size: 45px;
+    margin-bottom: 10px;
+}
+
+header h1 {
+    font-size: 34px;
+    color: #5146d8;
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #777f91;
+    font-size: 15px;
+}
+
+.note-editor {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.05);
+    margin-bottom: 30px;
+}
+
+.note-editor h2,
+.notes-heading h2 {
+    font-size: 20px;
+    margin-bottom: 18px;
+}
+
+textarea {
+    width: 100%;
+    min-height: 130px;
+    resize: vertical;
+    border: 1px solid #dfe2eb;
+    border-radius: 10px;
+    padding: 15px;
+    font-family: inherit;
+    font-size: 15px;
+    outline: none;
+    transition: border 0.2s;
+}
+
+textarea:focus {
+    border-color: #6658e8;
+}
+
+button {
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+    transition: 0.2s;
+}
+
+#addNoteBtn {
+    background: #594bdc;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    margin-top: 15px;
+}
+
+#addNoteBtn:hover {
+    background: #4235bd;
+    transform: translateY(-1px);
+}
+
+#message {
+    font-size: 13px;
+    margin-top: 10px;
+    color: #5146d8;
+}
+
+.notes-section {
+    margin-bottom: 35px;
+}
+
+.notes-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+#noteCount {
+    color: #777f91;
+    font-size: 14px;
+}
+
+.note-card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 13px;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.04);
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+.note-text {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    line-height: 1.6;
+    flex: 1;
+}
+
+.delete-btn {
+    background: #fff0f0;
+    color: #d83b48;
+    padding: 8px 12px;
+    border-radius: 7px;
+    flex-shrink: 0;
+}
+
+.delete-btn:hover {
+    background: #ffdddd;
+}
+
+.empty-message {
+    text-align: center;
+    padding: 35px 15px;
+    background: white;
+    border-radius: 12px;
+    color: #8990a0;
+}
+
+footer {
+    text-align: center;
+    color: #9299a8;
+    font-size: 13px;
+    padding: 20px;
+}
+
+@media (max-width: 500px) {
+    body {
+        padding: 25px 12px;
+    }
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    .note-editor {
+        padding: 18px;
+    }
+
+    .note-card {
+        padding: 15px;
+    }
+}

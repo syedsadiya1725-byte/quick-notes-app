@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quick Notes | Your Digital Notebook</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+        <header>
+            <div class="logo">📝</div>
+            <h1>Quick Notes</h1>
+            <p>Your thoughts, organized in one place.</p>
+        </header>
+
+        <section class="note-editor">
+            <h2>Create a Note</h2>
+
+            <textarea
+                id="noteInput"
+                placeholder="Write something you don't want to forget..."
+                rows="5"
+            ></textarea>
+
+            <button id="addNoteBtn">+ Add Note</button>
+            <p id="message"></p>
+        </section>
+
+        <section class="notes-section">
+            <div class="notes-heading">
+                <h2>My Notes</h2>
+                <span id="noteCount">0 notes</span>
+            </div>
+
+            <div id="notesList">
+                <p class="empty-message">Loading your notes...</p>
+            </div>
+        </section>
+
+        <footer>
+            Made with ❤️ | Quick Notes App
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
